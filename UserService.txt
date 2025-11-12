@@ -1,2 +1,5 @@
 Get the user Data
 proccesed some changes
+
+
+create an avatar for user
